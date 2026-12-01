@@ -37,22 +37,22 @@ Total: **495,670** lines of code across **858** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,861 · **Forks**: 1,059 · **Open issues**: 314 · **Contributors**: 84
+- **Stars**: 6,865 · **Forks**: 1,061 · **Open issues**: 314 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 199 · **Open PRs**: 117 · **Closed issues**: 222 · **Open issues**: 92 · **Commits**: 2030
+- **Releases**: 7 · **Merged PRs**: 199 · **Open PRs**: 116 · **Closed issues**: 222 · **Open issues**: 92 · **Commits**: 2030
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 15 | 0 | 12 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 26 | 2 | 16 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 37 | 2 | 40 | 0 |
-| last180d | 2026-06-03 | 0 | 21 | 89 | 10 | 80 | 20 |
-| 360d | 2025-12-05 | 7 | 199 | 117 | 222 | 92 | 1965 |
-| last720d | 2024-12-10 | 7 | 199 | 117 | 222 | 92 | 2030 |
+| 30d | 2026-11-01 | 0 | 0 | 14 | 0 | 12 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 25 | 2 | 15 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 35 | 2 | 40 | 0 |
+| last180d | 2026-06-04 | 0 | 20 | 88 | 10 | 79 | 20 |
+| 360d | 2025-12-06 | 7 | 199 | 116 | 222 | 92 | 1965 |
+| last720d | 2024-12-11 | 7 | 199 | 116 | 222 | 92 | 2030 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-workspace lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:18:59Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:45:47Z._

@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector.
+Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app
 
 [![x-cmd/install — hermes-workspace Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/hermes-workspace.svg?lang=zh)](https://x-cmd.com/install/hermes-workspace)
 
@@ -14,12 +14,12 @@ x install hermes-workspace
 
 ## 代码洞察
 
-合计: **495,670** 行代码（覆盖前 5 种语言、共 **858** 个文件）。
+合计: **496,065** 行代码（覆盖前 5 种语言、共 **860** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | JavaScript | 294,306 | 5,661 | 1,944 | 14 |
-| Tsx | 108,330 | 2,278 | 7,230 | 353 |
+| Tsx | 108,725 | 2,303 | 7,276 | 355 |
 | TypeScript | 76,937 | 4,251 | 7,324 | 483 |
 | Yaml | 12,011 | 89 | 2,978 | 6 |
 | Css | 1,709 | 143 | 145 | 2 |
@@ -33,26 +33,26 @@ x install hermes-workspace
 ## 发布
 
 - **最新版本**: `v2.3.0` (2026-05-08)
-- **最近提交**: 2026-08-22
+- **最近提交**: 2026-12-04
 
 ## 流行度
 
-- **Star**: 6,867 · **Fork**: 1,058 · **开放 issue**: 315 · **贡献者**: 84
+- **Star**: 6,868 · **Fork**: 1,057 · **开放 issue**: 316 · **贡献者**: 84
 
 ## 累计统计
 
-- **发布数**: 7 · **已合并 PR**: 199 · **开放 PR**: 116 · **已关闭 issue**: 222 · **开放 issue**: 93 · **提交数**: 2030
+- **发布数**: 7 · **已合并 PR**: 200 · **开放 PR**: 114 · **已关闭 issue**: 222 · **开放 issue**: 94 · **提交数**: 2031
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 12 | 0 | 12 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 25 | 0 | 15 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 34 | 2 | 41 | 0 |
-| last180d | 2026-06-07 | 0 | 17 | 87 | 9 | 78 | 20 |
-| 360d | 2025-12-09 | 7 | 199 | 116 | 222 | 93 | 1965 |
-| last720d | 2024-12-14 | 7 | 199 | 116 | 222 | 93 | 2030 |
+| 30d | 2026-11-05 | 0 | 1 | 11 | 0 | 13 | 1 |
+| last60d | 2026-10-06 | 0 | 1 | 24 | 0 | 16 | 1 |
+| 90d | 2026-09-06 | 0 | 1 | 33 | 2 | 42 | 1 |
+| last180d | 2026-06-08 | 0 | 18 | 84 | 9 | 78 | 21 |
+| 360d | 2025-12-10 | 7 | 200 | 114 | 222 | 94 | 1966 |
+| last720d | 2024-12-15 | 7 | 200 | 114 | 222 | 94 | 2031 |
 
 ## 改进这些数据
 
@@ -63,4 +63,4 @@ hermes-workspace 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:11:24Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T09:20:09Z._

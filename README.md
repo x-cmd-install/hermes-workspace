@@ -37,7 +37,7 @@ Total: **496,065** lines of code across **860** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,900 · **Forks**: 1,050 · **Open issues**: 318 · **Contributors**: 84
+- **Stars**: 6,901 · **Forks**: 1,049 · **Open issues**: 318 · **Contributors**: 84
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **496,065** lines of code across **860** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 12 | 0 | 14 | 1 |
-| last60d | 2026-10-23 | 0 | 1 | 22 | 0 | 17 | 1 |
-| 90d | 2026-09-23 | 0 | 1 | 28 | 2 | 35 | 1 |
-| last180d | 2026-06-25 | 0 | 12 | 78 | 6 | 64 | 21 |
-| 360d | 2025-12-27 | 7 | 200 | 118 | 222 | 96 | 1966 |
-| last720d | 2025-01-01 | 7 | 200 | 118 | 222 | 96 | 2031 |
+| 30d | 2026-11-23 | 0 | 1 | 12 | 0 | 14 | 1 |
+| last60d | 2026-10-24 | 0 | 1 | 22 | 0 | 17 | 1 |
+| 90d | 2026-09-24 | 0 | 1 | 28 | 2 | 35 | 1 |
+| last180d | 2026-06-26 | 0 | 12 | 78 | 6 | 64 | 21 |
+| 360d | 2025-12-28 | 7 | 200 | 118 | 222 | 96 | 1966 |
+| last720d | 2025-01-02 | 7 | 200 | 118 | 222 | 96 | 2031 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-workspace lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:24:42Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:27:04Z._

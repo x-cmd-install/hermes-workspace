@@ -47,12 +47,12 @@ Total: **496,065** lines of code across **860** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 12 | 0 | 14 | 1 |
-| last60d | 2026-10-24 | 0 | 1 | 22 | 0 | 17 | 1 |
-| 90d | 2026-09-24 | 0 | 1 | 28 | 2 | 35 | 1 |
-| last180d | 2026-06-26 | 0 | 12 | 78 | 6 | 64 | 21 |
-| 360d | 2025-12-28 | 7 | 200 | 118 | 222 | 96 | 1966 |
-| last720d | 2025-01-02 | 7 | 200 | 118 | 222 | 96 | 2031 |
+| 30d | 2026-11-24 | 0 | 1 | 12 | 0 | 14 | 1 |
+| last60d | 2026-10-25 | 0 | 1 | 22 | 0 | 16 | 1 |
+| 90d | 2026-09-25 | 0 | 1 | 28 | 2 | 35 | 1 |
+| last180d | 2026-06-27 | 0 | 12 | 77 | 6 | 63 | 21 |
+| 360d | 2025-12-29 | 7 | 200 | 118 | 222 | 96 | 1966 |
+| last720d | 2025-01-03 | 7 | 200 | 118 | 222 | 96 | 2031 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-workspace lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:27:04Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:58Z._
